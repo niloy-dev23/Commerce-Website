@@ -1,0 +1,131 @@
+@media (max-width:572px){
+    .bikeImage {
+	display: none;
+}
+.mainMenu ul {
+	gap: 24px;
+	align-items: center;
+}
+.bannerText h1 {
+	font-size: 60px;
+}
+.bannerText h2 {
+	font-size: 48px;
+}
+.bannerLine {
+	height: 2px;
+	width: 100%;
+	margin-top: 23px;
+	margin-bottom: 24px;
+}
+section#banner {
+	padding-top: 32px;
+	padding-bottom: 36px;
+}
+section#banner p {
+	font-size: 19px;
+	width: 100%;
+}
+.buttonAnimations {
+	display: flex;
+	margin-top: 30px;
+	gap: 34px;
+	align-items: center;
+	flex-direction: column;
+}
+.counterBoxes {
+	margin-top: 34px;
+	flex-direction: column;
+	gap: 35px;
+}
+h2.commonHead {
+	font-size: 28px;
+}
+p.commonSubHead {
+	font-size: 17px;
+	margin-top: 14px;
+}
+.bikeInfoList {
+	flex-direction: column;
+}
+.bikeListImage {
+	width: 100%;
+}
+.bikeDetails p {
+	font-size: 16px;
+	width: 70%;
+}
+.motorInfo {
+	margin-top: 37px;
+}
+.motorImage {
+	margin-top: 26px;
+}
+.commonButton {
+	width: 289px;
+	height: 64px;
+	line-height: 64px;
+}
+.commonButton a {
+	font-size: 18px;
+}
+.firstCol {
+	margin-top: -83px;
+}
+.secondCol {
+	gap: 27px;
+	margin-top: 27px;
+}
+.beforeArrow {
+	left: 30%;
+}
+.afterArrow{
+	left:70%;
+}
+.beforeArrow, .afterArrow {
+	top: 400px;
+}
+#testimonials .singleTestimonial {
+	padding: 31px 10px 19px 9px;
+	width: 293px;
+	height: 314px;
+}
+.subscribeButton {
+	width: 326px;
+}
+.subscribeButton input {
+	width: 210px;
+	padding: 7px 20px;
+}
+.subscribeButton button {
+	width: 85px;
+	font-size: 13px;
+}
+section#subscribe {
+	padding-top: 56px;
+	padding-bottom: 30px;
+}
+.subscribeButton {
+	margin-top: 32px;
+}
+.footerBike {
+	display: none;
+}
+footer .footer {
+	gap: 35px;
+	margin-bottom: 19px;
+	flex-direction: column;
+}
+.firstList {
+	margin-left: 0%;
+}
+.socialMedias {
+	gap: 82px;
+}
+footer {
+	padding-top: 28px;
+}
+section#accessories .bikeImage3 {
+	display: none;
+}
+}

@@ -1,0 +1,551 @@
+/* Font Import Links */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+/* Common CSS Starts */
+*{
+    margin:0;
+    padding:0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: var(--ubuntu);
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+    padding: 0;
+}
+h1,h2,h3,h4,h5,h6,p,ul,ol{
+    margin: 0;
+    padding: 0;
+}
+img{
+    width: 100%;
+    max-width: 100%;
+}
+:root{
+    --textColor:#42454A;
+    --ubuntu: "Ubuntu", sans-serif;
+    --poppins:"Poppins", sans-serif;
+}
+/* Common CSS Ends */
+/* Main Menu Starts */
+.mainMenu{
+    border-bottom: 1px solid #EAE8F3;
+    padding:26px 0px;
+}
+.mainMenu ul{
+    gap:77px;
+    align-items: center;
+}
+.mainMenu ul li a{
+    font-size: 14px;
+    font-weight: 400;
+    color:var(--textColor);
+    padding-bottom: 15px;
+    position: relative;
+    transition: all linear .4s;
+}
+.mainMenu ul li a::after{
+    transition: all linear .2s;
+    content:'';
+    width:0%;
+    height:1px;
+    background-color: var(--textColor);
+    position: absolute;
+    bottom:0;
+    left:0;
+}
+.mainMenu ul li a:hover::after{
+    width:100%;
+}
+.mainMenu .signButtons a{
+    font-size: 14px;
+    font-weight: 400;
+    color:white;
+    letter-spacing: 2%;
+    padding:16px 26px;
+    background-color: #42454A;
+    border-radius: 4px;
+    transition: all linear .4s;
+}
+.signButtons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:24px;
+}
+.mainMenu .signButtons a:hover{
+    color:var(--textColor);
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+/* Main Menu Ends */
+/* Banner Part Starts */
+section#banner{
+    padding-top:84px;
+    padding-bottom: 127px;
+    position: relative;
+}
+.bannerText h1{
+    font-size: 90px;
+    font-weight: 300;
+}
+.bannerText h2{
+    font-size: 90px;
+    font-weight: 700;
+}
+.bannerLine{
+    height:4px;
+    width: 335px;
+    background-color: var(--textColor);
+    margin-top: 93px;
+    margin-bottom: 62px;
+}
+section#banner p{
+    font-weight: 400;
+    font-size: 22px;
+    width: 353px;
+}
+.buttonAnimations .arrowImage{
+    width:58px;
+    height:58px;
+}
+.buttonAnimations{
+    display: flex;
+    margin-top: 44px;
+    gap:50px;
+    align-items: center;
+}
+.firstButton{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:12px;
+}
+.firstButton a{
+    font-weight: 500;
+    font-size: 20px;
+    color:var(--textColor);
+}
+.videoLink a{
+    font-size: 18px;
+    font-weight: 500;
+    color:var(--textColor);
+    width:87px;
+}
+.bikeImage{
+    width:856px;
+    position: absolute;
+    top:0;
+    right:0;
+    transition: all linear .4s;
+}
+.bikeImage:hover{
+    right:175px;
+}
+.counterBoxes{
+    margin-top: 209px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.singleBox{
+    border-radius: 7px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    padding:30px 18px;
+    width:174px;
+    height:137px;
+}
+.singleBox span{
+    font-size: 40px;
+}
+span.span{
+    margin-right: 10px;
+}
+.singleBox h2{
+    font-size: 18px;
+    font-weight: 700;
+    color:var(--textColor);
+    text-align: center;
+}
+.singleBox h3{
+    font-weight: 400;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* Text Animation Part Starts */
+.masked-text {
+    color: transparent;
+    background-image: url('https://images.unsplash.com/photo-1732535725600-f805d8b33c9c?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); 
+    background-size: 200%; /* Enlarged for smooth animation */
+    background-position: 0 50%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-background 5s infinite alternate linear;
+}
+
+@keyframes animate-background {
+    0% {
+        background-position: 0 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+/* Text Animation Part Ends */
+/* Rotating Text Part Starts */
+.go-down-btn {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+
+  svg {
+    position: relative;
+    z-index: -1;
+    display: block;
+  }
+
+  text {
+    font-size: 11px;
+    transform-origin: center;
+  }
+}
+@keyframes rotate-btn{
+  to{ transform: rotate(360deg); }
+}
+.go-down-btn text{
+  animation: rotate-btn 10s linear infinite;
+}
+/* Rotating Text Part Ends */
+/* Banner Part Ends */
+/* Product Info Part Starts */
+h2.commonHead{
+    font-weight: 700;
+    font-size: 50px;
+    text-align: center;
+}
+p.commonSubHead{
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 34px;
+}
+.bikeInfoList{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bikeListImage{
+    width:748px;
+}
+.detailsLogo{
+    width:49px;
+}
+.bikeDetails p{
+    font-weight: 400;
+    font-size: 20px;
+}
+.bikeDetails{
+    display: flex;
+    gap:18px;
+    align-items: center;
+}
+.bikeDetails ul{
+    display: flex;
+    flex-direction: column;
+    gap:34px;
+}
+.motorImage{
+    margin-top: 56px;
+}
+.motorInfo{
+    margin-top: 143px;
+}
+/* Product Info Part Ends */
+/* Accessories Part Start */
+section#accessories{
+    margin-top: 292px;
+    position: relative;
+}
+.golfAccessories h2, .golfAccessories p{
+    text-align: left;
+    margin-top: 0;
+}
+.accessoriesRow{
+    margin-top: 112px;
+}
+.golfAccessories{
+    margin-top: 48px;
+}
+.golfAccessories .tikMark{
+    width:49px;
+}
+.golfAccessories .golfDetailItem{
+    display: flex;
+    align-items: center;
+    gap:18px;
+    margin-top: 33px;
+}
+.secondGolf{
+    display: flex;
+    justify-content: end;
+}
+section#accessories .bikeImage3{
+    width:779px;
+    position: absolute;
+    top:57%;
+    left:0;
+}
+.commonButton{
+    width:570px;
+    height:94px;
+    border:2px solid var(--textColor);
+    border-radius: 10px;
+    text-align: center;
+    line-height: 94px;
+    margin: 0 auto;
+}
+.commonButton a{
+    color:var(--textColor);
+    font-weight: 700;
+    font-size: 30px;
+}
+section#accessories .commonButton{
+    margin-top: 74px;
+}
+/* Accessories Part End */
+/* Gallery Part Starts */
+section#gallery{
+    margin-top: 127px;
+}
+section#gallery .commonButton{
+    margin: 0;
+    margin-top: 27px;
+}
+.scooterImage{
+    margin-bottom: 55px;
+}
+.bikeParts{
+    margin-top: 112px;
+}
+.firstCol{
+    margin-top: 190px;
+}
+.secondCol{
+    display: flex;
+    flex-direction: column;
+    gap:96px;
+}
+/* Gallery Part Ends */
+/* Color Slider Part Starts */
+section#colors{
+    margin-top: 128px;
+}
+.slick-list{
+    padding:0 !important;
+    width:100% !important;
+}
+.slider-nav img{
+    width:245px !important;
+}
+.slick-track::before, .slick-track::after{
+    display: none !important;
+}
+section#colors .mySlider{
+    position: relative;
+    padding: 0 !important;
+    margin-top: 152px;
+}
+.slider-nav{
+    width:100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    position: absolute;
+    top:83%;
+    left:0;
+}
+.slick-track{
+    display: flex !important;
+    justify-content: space-between !important;
+}
+/* Color Slider Part Ends */
+/* Testimonial Part Starts */
+section#testimonials{
+    margin-top: 210px;
+    padding-top:78px;
+    padding-bottom: 167px;
+    background-color: #FAFAFA;
+}
+section#testimonials h2{
+    font-weight: 700;
+    font-size: 50px;
+    text-align: center;
+}
+#testimonials .singleTestimonial{
+    padding:52px 22px 54px 34px;
+    border:1px solid #D8D8D8;
+    width:360px;
+    height:366px;
+    text-align: center;
+    transition: all linear .4s;
+}
+#testimonials .stars img{
+    width:96px;
+}
+#testimonials .commonSubHead{
+    margin-top: 12px;
+}
+.authorPic{
+    width:48px;
+}
+.aboutAuthor{
+    text-align: left;
+}
+.aboutAuthor h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.aboutAuthor p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.author{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    margin-top: 47px;
+}
+.singleTestimonial:hover{
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.singleTestimonial .stars img{
+    margin: 0 auto;
+}
+.testimonialsParent{
+    position: relative;
+    margin-top: 41px;
+}
+.beforeArrow, .afterArrow{
+    position: absolute;
+    top:450px;
+    width:44px;
+    height:44px;
+    font-size: 42px;
+    transform: translate(-50%, -50%);
+}
+.beforeArrow:hover, .afterArrow:hover{
+    color:white;
+    background-color: black;
+    border-radius: 50%;
+}
+.beforeArrow{
+    left:45%;
+}
+.afterArrow{
+    left:55%;
+}
+.box{
+    width:20px;
+    height:20px;
+    background-color: blue;
+}
+/* Testimonial Part Ends */
+/* Subscribe Part Starts */
+section#subscribe{
+    padding-top:121px;
+    padding-bottom:127px;
+    background-color: white;
+}
+.subscribeButton{
+    width:616px;
+    height:81px;
+    display: flex;
+    gap:20px;
+    margin-top: 59px;
+}
+.subscribeButton input{
+    width:400px;
+    border-radius: 10px;
+    border: 0;
+    outline: 0;
+    background-color: #FAFAFA;
+    padding:27px 38px;
+}
+.subscribeButton input::placeholder{
+    font-weight: 400;
+    font-size: 20px;
+}
+.subscribeButton button{
+    width:196px;
+    border-radius: 10px;
+    border: 0;
+    background-color: var(--textColor);
+    font-weight: 400;
+    font-size: 20px;
+    color:#FBFBFB;
+}
+.subscribeParent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* Subscribe Part Ends */
+/* Footer Part Starts */
+footer{
+    background-color: var(--textColor);
+    padding-top: 99px;
+    position: relative;
+}
+footer .footer{
+    display: flex;
+    gap:105px;
+    margin-bottom: 118px;
+}
+.singleList h2{
+    font-weight: 700;
+    font-size: 22px;
+    margin-bottom: 54px;
+    color:#FBFBFB;
+}
+.singleList .listParent{
+    display: flex;
+    flex-direction: column;
+    gap:40px;
+}
+.singleList .listParent p{
+    font-weight: 400;
+    font-size: 16px;
+    color:#FBFBFB;
+}
+.firstList{
+    margin-left: 54%;
+}
+.socialMedias{
+    display: flex;
+    gap:16px;
+    margin-top: 23px;
+}
+.socilaMedias img{
+    width:32px;
+}
+.footerBike{
+    width:795px;
+    position: absolute;
+    top:-100px;
+    left:10px;
+}
+.copyRight p{
+    font-weight: 400;
+    font-size: 16px;
+    font-family: var(--poppins);
+    text-align: center;
+    color:#FBFBFB;
+}
+/* Footer Part Ends */
